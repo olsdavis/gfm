@@ -1,0 +1,26 @@
+# @package _global_
+
+defaults:
+  - override /data: hyperbolic
+  - override /model: hyperbolic_mf
+  - override /callbacks: default
+  - override /trainer: default
+
+# all parameters below will be merged with parameters from default configurations set above
+# this allows you to overwrite only specified parameters
+
+tags: ["hyperbolic", "meanflow"]
+
+seed: 12345
+
+trainer:
+  min_epochs: 1000
+  max_epochs: 1000
+
+model:
+  metric_normalize: false
+
+logger:
+  wandb:
+    tags: ${tags}
+    group: "hyperbolic"

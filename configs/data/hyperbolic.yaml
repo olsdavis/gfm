@@ -1,0 +1,5 @@
+_target_: gfm.data.synthetic_datamodule.SyntheticDataModule
+data_type: hyperbolic
+batch_size: 512
+num_workers: 1
+pin_memory: True
