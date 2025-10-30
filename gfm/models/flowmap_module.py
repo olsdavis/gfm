@@ -136,8 +136,6 @@ class FlowMapModule(RiemannianGenerativeModule):
     def _esd_loss(self, x0: Tensor, x1: Tensor, s: Tensor, t: Tensor) -> Tensor:
         """
         Eulerian self-distillation loss.
-
-        NOTE: This has been implemented using the mean flow formulation.
         """
         with torch.no_grad():
             i_s = self._interpolant(x0, x1, s)
